@@ -7,7 +7,7 @@
 
 ## About Me
 
-I am a Computer Science undergraduate with a strong interest in **problem solving**, **data structures & algorithms**, and **software development**. I enjoy building applications and exploring **AI/ML concepts**, particularly **Transformers, Attention Mechanisms, and NLP**.
+I am a Computer Science undergraduate with a strong interest in **problem solving**, **data structures & algorithms**, and **software development**. I enjoy building applications and exploring **AI/ML concepts**.
 
 ---
 
@@ -45,17 +45,11 @@ I am a Computer Science undergraduate with a strong interest in **problem solvin
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=default)
-
----
 
 ## Contact
 
 * **Email:** [asrajamalashraf@gmail.com](mailto:asrajamalashraf@gmail.com)
-* **GitHub:** [https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+* **GitHub:** [https://github.com/Asra-jml](https://github.com/Asra-jml)
 
 ---
 
