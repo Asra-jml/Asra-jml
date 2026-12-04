@@ -2,7 +2,7 @@
 
 🎓 **3rd Year B.Tech CSE @ BIT Mesra** | **Developer** | **Problem Solver** | **AI/ML Enthusiast**
 
-[Portfolio]() • [Email](mailto:asrajamalashraf@gmail.com) • [LinkedIn](https://www.linkedin.com/in/asra-jamal-b5b221276)
+[Portfolio](https://myportfolio-blue-three-pwzsw2n8mp.vercel.app/) • [Email](mailto:asrajamalashraf@gmail.com) • [LinkedIn](https://www.linkedin.com/in/asra-jamal-b5b221276)
 
 ---
 
