@@ -38,6 +38,16 @@ I enjoy engineering systems where **correctness, reliability, security and the u
 | 📦 **[Inventory Management System](https://github.com/Asra-jml/Inventory-Management-System)** | Role-based access, inventory activity logs, stock alerts and operational dashboards | React · Express · PostgreSQL |
 | 👁️ **[Multimodal Visual Question Answering](https://github.com/Asra-jml/multimodal-visual-question-answering)** | GPU/HPC research on multimodal attention, with a reproducible synthetic PyTorch demonstration | Python · PyTorch · ResNet · NLP |
 
+## 🤝 Public contributions
+
+Three pull requests I authored that were merged into other teams’ repositories.
+
+| Merged PR | What I changed | Merged |
+| :--- | :--- | :--- |
+| [Tekurious LMS #1](https://github.com/Tekurious-LMS/tekuriouslms/pull/1) | Defined the Prisma schema and added the initial SQL migration, including user and role tables. | Dec 2025 |
+| [Odoo Hackathon #1](https://github.com/adivish31/odoo_hackathon/pull/1) | Added TypeScript forms and dashboard components for creating and completing trips, registering vehicles and tracking trip status. | Jul 2026 |
+| [E-Summit #12](https://github.com/AnujNayak108/ESummit25/pull/12) | Updated the React navigation bar and added smooth scrolling between page sections. | Jan 2025 |
+
 ## 🛠️ Technical toolkit
 
 **Languages**
