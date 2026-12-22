@@ -38,9 +38,12 @@ I enjoy engineering systems where **correctness, reliability, security and the u
 | 📦 **[Inventory Management System](https://github.com/Asra-jml/Inventory-Management-System)** | Role-based access, inventory activity logs, stock alerts and operational dashboards | React · Express · PostgreSQL |
 | 👁️ **[Multimodal Visual Question Answering](https://github.com/Asra-jml/multimodal-visual-question-answering)** | GPU/HPC research on multimodal attention, with a reproducible synthetic PyTorch demonstration | Python · PyTorch · ResNet · NLP |
 
-## 🤝 Public contributions
+## 🤝 Open source & collaboration
 
-Three pull requests I authored that were merged into other teams’ repositories.
+**[rigdiff #70](https://github.com/Sabdikay/rigdiff/pull/70)** · TypeScript · Node.js  
+Added an end-to-end test that checks both CLI version flags against package metadata in a temporary directory without Git setup. [View the diff](https://github.com/Sabdikay/rigdiff/pull/70/files)
+
+### Merged team contributions
 
 | Merged PR | What I changed | Merged |
 | :--- | :--- | :--- |
