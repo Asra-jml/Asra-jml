@@ -61,12 +61,14 @@ Added an end-to-end test that checks both CLI version flags against package meta
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,ts&theme=dark" alt="C++, Python, Java, JavaScript, TypeScript"/>
 </p>
+
 **Backend & databases**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,prisma&theme=dark" alt="Node.js, Express, FastAPI, PostgreSQL, MongoDB, Prisma"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
+
 **Frontend, AI & developer tools**
 
 <p align="left">
