@@ -40,10 +40,10 @@ I enjoy engineering systems where **correctness, reliability, security and the u
 
 ## 🤝 Open source & collaboration
 
-**[AutoXGBoost #424](https://github.com/esploro-group/autoxgb/pull/424)** · Python · pandas  
+**[AutoXGBoost #424](https://github.com/esploro-group/autoxgb/pull/424)** · **Merged 22 Dec 2026** · Python · pandas  
 Added business-day seasonality support for `B` and `2B` with regression tests. All 84 tests in the seasonality module passed locally. [View the diff](https://github.com/esploro-group/autoxgb/pull/424/files)
 
-**[rigdiff #70](https://github.com/Sabdikay/rigdiff/pull/70)** · TypeScript · Node.js  
+**[rigdiff #70](https://github.com/Sabdikay/rigdiff/pull/70)** · [![PR status](https://img.shields.io/github/pulls/detail/state/Sabdikay/rigdiff/70)](https://github.com/Sabdikay/rigdiff/pull/70) · TypeScript · Node.js  
 Added an end-to-end test that checks both CLI version flags against package metadata in a temporary directory without Git setup. [View the diff](https://github.com/Sabdikay/rigdiff/pull/70/files)
 
 ### Merged team contributions
