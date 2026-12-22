@@ -1,99 +1,63 @@
+<div align="center">
+
 # Hi, I'm Asra Jamal Ashraf
 
-🎓 **3rd Year B.Tech CSE @ BIT Mesra** | **Developer** | **Problem Solver** | **AI/ML Enthusiast**
+**Software Engineer · Backend & Full-Stack Development · Applied AI**
 
-[Portfolio](https://myportfolio-blue-three-pwzsw2n8mp.vercel.app/) • [Email](mailto:asrajamalashraf@gmail.com) • [LinkedIn](https://www.linkedin.com/in/asra-jamal-b5b221276)
+Final-year B.Tech CSE student at **BIT Mesra** | Building reliable, data-intensive software
 
----
+[Portfolio](https://myportfolio-blue-three-pwzsw2n8mp.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/asra-jamal-b5b221276) · [Email](mailto:asrajamalashraf@gmail.com) · [LeetCode](https://leetcode.com/u/Slayerth/)
 
-## About Me
-
-I am a **Computer Science undergraduate** with a strong foundation in **data structures, algorithms, and software development**. I enjoy solving challenging problems and building reliable, scalable applications.
-
-My interests lie in **full-stack development** and **AI/ML**, where I explore concepts such as **transformers, attention mechanisms, and NLP** while focusing on writing clean, efficient, and maintainable code.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## Engineering in practice
 
-### 💻 Languages
+- **Jharkhand Police CID — Pratibimbh:** Re-engineered a critical District LBS application workflow, improving reliability with queued processing, retries, deduplication and secure synchronization. Helped clear a backlog of ~5,900 requests and added 57 automated tests.
+- **Cactus.ai — Software Development Intern:** Built invoice analytics, interactive dashboards, reporting workflows and CSV/PPT exports using React, Node.js and MongoDB.
+- **Tata Steel — Vocational Trainee:** Developed SkillLab AI, an end-to-end virtual ML assessment platform with AI evaluation, progress analytics and a persistent backend.
+
+I enjoy engineering systems where **correctness, reliability, security and the user experience** matter — particularly financial infrastructure, backend services and data-intensive applications.
+
+## Selected projects
+
+| Project | Engineering focus | Stack |
+| :--- | :--- | :--- |
+| **[Bahikhata — Settlement Integrity Engine](https://github.com/Asra-jml/AI-Powered-Financial-Reconciliation-Engine)** | Three-way financial reconciliation, deterministic matching, integer-paise accounting, idempotent ingestion and auditable exceptions; test-mode/simulated inputs | TypeScript · Express · SQLite · Zod |
+| **[Industrial Knowledge Intelligence](https://github.com/Asra-jml/Industrial_Knowledge_Intelligence)** | RAG expert copilot and compliance features; retrieval over 475 documents and 8,050 chunks with source citations | Python · FastAPI · FAISS · Next.js |
+| **[SkillLab AI](https://github.com/Asra-jml/Virtual-Lab-Simulation)** | Full-stack ML assessment application with rubric-based evaluation, asynchronous processing and mastery analytics | Node.js · Express · SQLite · Gemini |
+| **[Financial Fraud Detection Agent](https://github.com/Asra-jml/Fraud_detection_PS7)** | Transaction preprocessing, anomaly detection with Isolation Forest and analysis of suspicious activity | Python · pandas · scikit-learn |
+| **[Inventory Management System](https://github.com/Asra-jml/Inventory-Management-System)** | Role-based access, inventory activity logs, stock alerts and operational dashboards | React · Express · PostgreSQL |
+| **[Multimodal Visual Question Answering](https://github.com/Asra-jml/multimodal-visual-question-answering)** | GPU/HPC research on multimodal attention, with a reproducible synthetic PyTorch demonstration | Python · PyTorch · ResNet · NLP |
+
+## Technical toolkit
 
 <p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://skillicons.dev/icons?i=ts" /></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" /></a>
-  <a href="https://www.java.com/" target="_blank"><img src="https://skillicons.dev/icons?i=java" /></a>
-  <a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" /></a>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"><img src="https://skillicons.dev/icons?i=c" /></a>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts&theme=dark" alt="C++, Python, Java, JavaScript, TypeScript"/>
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,sqlite&theme=dark" alt="Node.js, Express, FastAPI, PostgreSQL, MongoDB, SQLite"/>
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,pytorch,git,github&theme=dark" alt="React, Next.js, Tailwind, PyTorch, Git and GitHub"/>
 </p>
 
----
+**Backend:** REST APIs · authentication and authorization · relational data modeling · asynchronous workflows · testing  
+**Frontend:** React · Next.js · React Native · interactive analytics  
+**AI:** Retrieval-augmented generation · embeddings · vector search · ML model evaluation
 
-### 🎨 Frontend
+## Problem solving & achievements
 
-<p align="left">
-  <a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react" /></a>
-  <a href="https://nextjs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
-  <a href="https://redux.js.org/" target="_blank"><img src="https://skillicons.dev/icons?i=redux" /></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" /></a>
-</p>
-
----
-
-### ⚙️ Backend & Databases
-
-<p align="left">
-  <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" /></a>
-  <a href="https://expressjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=express" /></a>
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://skillicons.dev/icons?i=firebase" /></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb" /></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" /></a>
-  <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" /></a>
-  <a href="https://redis.io/" target="_blank"><img src="https://skillicons.dev/icons?i=redis" /></a>
-</p>
+- **Codeforces Specialist** — peak rating **1493**
+- **Flipkart GRiD 7.0** semifinalist
+- **Smart India Hackathon** — 4th out of 73 teams at the institute-level selection
+- **PW SOS Pitch Summit 2025** — Top 5 pitches
 
 ---
 
-### 🤖 AI / ML
+<div align="center">
 
-<p align="left">
-  <a href="https://pytorch.org/" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch" /></a>
-  <a href="https://opencv.org/" target="_blank"><img src="https://skillicons.dev/icons?i=opencv" /></a>
-</p>
+Open to software engineering opportunities and collaboration on meaningful products.
 
-* NumPy
-* Pandas
-* Scikit-Learn
-* GloVe Embeddings
-* NLP, Transformers & Attention Mechanisms
-
----
-
-### 🛠️ Development Tools
-
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" /></a>
-  <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" /></a>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" /></a>
-  <a href="https://www.postman.com/" target="_blank"><img src="https://skillicons.dev/icons?i=postman" /></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker" /></a>
-  <a href="https://vitejs.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=vite" /></a>
-  <a href="https://www.npmjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=npm" /></a>
-  <a href="https://vercel.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vercel" /></a>
-
-## 📌 What I’m Currently Working On
-
-* Building **full-stack web applications** with modern frameworks
-* Exploring **AI/ML projects**, focusing on NLP, transformers, and deep learning fundamentals
-
----
-
-## 🤝 Let’s Connect
-
-If you’re interested in **development, problem solving, or collaboration**, feel free to reach out.
-
----
-
-### ⭐ *“Consistency in problem solving and learning is the key to strong engineering.”*
+</div>
